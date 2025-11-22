@@ -1,0 +1,24 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://wyecare-solutions.web.app/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
+
+# Disallow admin or internal pages if any
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /dist/
+
+# Allow important pages
+Allow: /
+Allow: /privacy-policy
+Allow: /contact
+
+# Block common bot traps
+Disallow: *?utm_*
+Disallow: *?ref=*
+Disallow: *?source=*

@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "wyecare-solutions"
+  },
+  "targets": {
+    "wyecare-solutions": {
+      "hosting": {
+        "portfolio": [
+          "anandhusatheesh"
+        ]
+      }
+    }
+  }
+}
