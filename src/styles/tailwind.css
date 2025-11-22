@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap");
 
 /* Move :root styles BEFORE the themes import */
 :root {
@@ -7,6 +8,37 @@
   --safe-area-inset-bottom: env(safe-area-inset-bottom);
   --safe-area-inset-left: env(safe-area-inset-left);
   --safe-area-inset-right: env(safe-area-inset-right);
+
+  /* UAE Flag Colors */
+  --uae-red: #ce1126;
+  --uae-green: #00732f;
+  --uae-white: #ffffff;
+  --uae-black: #000000;
+
+  /* Dubai Luxury Palette - Gold & Bronze */
+  --dubai-gold: #c9a962;
+  --dubai-gold-light: #e8d7ae;
+  --dubai-gold-dark: #a68a4d;
+  --dubai-bronze: #cd7f32;
+  --dubai-copper: #b87333;
+
+  /* Desert Tones */
+  --desert-sand: #f4e8d0;
+  --desert-dune: #e6d5b8;
+  --desert-stone: #c9b99a;
+  --desert-sunset: #d4a373;
+
+  /* Architectural Blacks & Grays */
+  --dubai-obsidian: #0a0a0a;
+  --dubai-charcoal: #1a1a1a;
+  --dubai-steel: #2a2a2a;
+  --dubai-concrete: #3a3a3a;
+  --dubai-glass: #4a4a4a;
+
+  /* Sky & Water */
+  --arabian-sky: #87ceeb;
+  --persian-gulf: #006994;
+  --night-sky: #0d1b2a;
 
   --base-50: oklch(0.985 0.0013 286.84);
   --base-100: oklch(0.967 0.0027 286.38);
@@ -21,38 +53,38 @@
   --base-950: oklch(0.141 0.004 285.83);
   --base-1000: oklch(0.096 0.0027 285.79);
 
-  --background: var(--color-white);
-  --foreground: var(--base-800);
+  --background: var(--desert-sand);
+  --foreground: var(--dubai-obsidian);
   --card: var(--color-white);
-  --card-foreground: var(--base-800);
+  --card-foreground: var(--dubai-obsidian);
   --popover: var(--color-white);
-  --popover-foreground: var(--base-800);
-  --primary: var(--base-950);
-  --primary-foreground: var(--color-white);
-  --secondary: var(--base-300);
-  --secondary-foreground: var(--base-800);
-  --muted: var(--color-neutral-100);
-  --muted-foreground: var(--color-neutral-500);
-  --accent: var(--base-200);
-  --accent-foreground: var(--base-800);
+  --popover-foreground: var(--dubai-obsidian);
+  --primary: var(--dubai-gold);
+  --primary-foreground: var(--dubai-obsidian);
+  --secondary: var(--desert-dune);
+  --secondary-foreground: var(--dubai-obsidian);
+  --muted: var(--desert-sand);
+  --muted-foreground: var(--dubai-concrete);
+  --accent: var(--dubai-bronze);
+  --accent-foreground: var(--color-white);
   --destructive: oklch(0.577 0.245 27.325);
-  --border: var(--base-200);
-  --input: var(--base-300);
-  --ring: var(--base-800);
-  --chart-1: var(--base-950);
-  --chart-2: var(--base-600);
-  --chart-3: var(--base-800);
-  --chart-4: var(--base-400);
-  --chart-5: var(--base-300);
-  --radius: 0.5rem;
-  --sidebar: var(--base-100);
-  --sidebar-foreground: var(--base-800);
-  --sidebar-primary: var(--base-950);
-  --sidebar-primary-foreground: var(--color-white);
-  --sidebar-accent: var(--base-200);
-  --sidebar-accent-foreground: var(--base-800);
-  --sidebar-border: var(--base-200);
-  --sidebar-ring: var(--base-800);
+  --border: var(--dubai-gold-dark);
+  --input: var(--desert-dune);
+  --ring: var(--dubai-gold);
+  --chart-1: var(--dubai-gold);
+  --chart-2: var(--dubai-bronze);
+  --chart-3: var(--persian-gulf);
+  --chart-4: var(--uae-green);
+  --chart-5: var(--desert-sunset);
+  --radius: 0rem;
+  --sidebar: var(--desert-sand);
+  --sidebar-foreground: var(--dubai-obsidian);
+  --sidebar-primary: var(--dubai-gold);
+  --sidebar-primary-foreground: var(--dubai-obsidian);
+  --sidebar-accent: var(--desert-dune);
+  --sidebar-accent-foreground: var(--dubai-obsidian);
+  --sidebar-border: var(--dubai-gold-dark);
+  --sidebar-ring: var(--dubai-gold);
 
   --display-weight: 700;
 
@@ -70,35 +102,302 @@
 }
 
 .dark {
-  --background: var(--base-950);
-  --foreground: var(--base-200);
-  --card: var(--base-950);
-  --card-foreground: var(--base-200);
-  --popover: var(--base-950);
-  --popover-foreground: var(--base-200);
-  --primary: var(--base-50);
-  --primary-foreground: var(--base-900);
-  --secondary: var(--base-500);
-  --secondary-foreground: var(--base-200);
-  --muted: var(--base-900);
-  --muted-foreground: var(--base-400);
-  --accent: var(--base-900);
-  --accent-foreground: var(--base-200);
+  --background: var(--dubai-obsidian);
+  --foreground: var(--dubai-gold-light);
+  --card: var(--dubai-charcoal);
+  --card-foreground: var(--dubai-gold-light);
+  --popover: var(--dubai-charcoal);
+  --popover-foreground: var(--dubai-gold-light);
+  --primary: var(--dubai-gold);
+  --primary-foreground: var(--dubai-obsidian);
+  --secondary: var(--dubai-steel);
+  --secondary-foreground: var(--dubai-gold-light);
+  --muted: var(--dubai-steel);
+  --muted-foreground: var(--dubai-glass);
+  --accent: var(--dubai-bronze);
+  --accent-foreground: var(--color-white);
   --destructive: oklch(0.704 0.191 22.216);
-  --border: var(--base-800);
-  --input: var(--base-700);
-  --ring: var(--base-200);
-  --chart-1: var(--base-50);
-  --chart-2: var(--base-400);
-  --chart-3: var(--base-200);
-  --chart-4: var(--base-600);
-  --chart-5: var(--base-700);
-  --sidebar: var(--base-900);
-  --sidebar-foreground: var(--base-200);
-  --sidebar-primary: var(--base-50);
-  --sidebar-primary-foreground: var(--base-900);
-  --sidebar-accent: var(--base-800);
-  --sidebar-accent-foreground: var(--base-200);
-  --sidebar-border: var(--base-800);
-  --sidebar-ring: var(--base-200);
+  --border: var(--dubai-gold-dark);
+  --input: var(--dubai-concrete);
+  --ring: var(--dubai-gold);
+  --chart-1: var(--dubai-gold);
+  --chart-2: var(--dubai-bronze);
+  --chart-3: var(--arabian-sky);
+  --chart-4: var(--uae-green);
+  --chart-5: var(--desert-sunset);
+  --sidebar: var(--dubai-charcoal);
+  --sidebar-foreground: var(--dubai-gold-light);
+  --sidebar-primary: var(--dubai-gold);
+  --sidebar-primary-foreground: var(--dubai-obsidian);
+  --sidebar-accent: var(--dubai-steel);
+  --sidebar-accent-foreground: var(--dubai-gold-light);
+  --sidebar-border: var(--dubai-gold-dark);
+  --sidebar-ring: var(--dubai-gold);
+}
+
+/* Typography System */
+body {
+  font-family: "Cormorant Garamond", "Georgia", serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Playfair Display", "Georgia", serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.arabic-text {
+  font-family: "Amiri", "Times New Roman", serif;
+  direction: rtl;
+  font-weight: 700;
+}
+
+/* Dubai Luxury Gradients */
+.dubai-gold-gradient {
+  background: linear-gradient(
+    135deg,
+    var(--dubai-gold-dark) 0%,
+    var(--dubai-gold) 50%,
+    var(--dubai-gold-light) 100%
+  );
+}
+
+.dubai-sunset-gradient {
+  background: linear-gradient(
+    180deg,
+    var(--desert-sunset) 0%,
+    var(--dubai-bronze) 50%,
+    var(--dubai-copper) 100%
+  );
+}
+
+.dubai-night-gradient {
+  background: linear-gradient(
+    135deg,
+    var(--night-sky) 0%,
+    var(--dubai-obsidian) 100%
+  );
+}
+
+/* Architectural Elements */
+.architectural-border {
+  position: relative;
+  border: 1px solid var(--dubai-gold-dark);
+}
+
+.architectural-border::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: -4px;
+  right: -4px;
+  bottom: -4px;
+  border: 1px solid var(--dubai-gold-light);
+  pointer-events: none;
+  opacity: 0.3;
+}
+
+.geometric-accent {
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - 20px),
+    calc(100% - 20px) 100%,
+    0 100%
+  );
+}
+
+/* UAE Skyline Effects */
+.uae-skyline-bg {
+  background-image: url("/skyline.jpg");
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.uae-skyline-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(10, 10, 10, 0.95) 0%,
+    rgba(10, 10, 10, 0.7) 20%,
+    rgba(10, 10, 10, 0.4) 40%,
+    rgba(201, 169, 98, 0.1) 70%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+.uae-skyline-overlay {
+  background: linear-gradient(
+    to top,
+    rgba(10, 10, 10, 0.9) 0%,
+    rgba(10, 10, 10, 0.6) 30%,
+    transparent 70%
+  );
+}
+
+/* Luxury Text Effects */
+.gold-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--dubai-gold-dark) 0%,
+    var(--dubai-gold-light) 50%,
+    var(--dubai-gold-dark) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 3s linear infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: -200% center;
+  }
+}
+
+/* Color Accents */
+.uae-red-accent {
+  color: var(--uae-red);
+}
+.uae-green-accent {
+  color: var(--uae-green);
+}
+.uae-gold-accent {
+  color: var(--dubai-gold);
+}
+.dubai-bronze-accent {
+  color: var(--dubai-bronze);
+}
+
+/* Location Highlight - Luxury Version */
+.uae-location-highlight {
+  background: linear-gradient(
+    135deg,
+    var(--dubai-gold) 0%,
+    var(--dubai-bronze) 100%
+  );
+  color: var(--dubai-obsidian);
+  padding: 1rem 1.5rem;
+  font-weight: 600;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(201, 169, 98, 0.3);
+}
+
+.uae-location-highlight::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  animation: slide 3s infinite;
+}
+
+@keyframes slide {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+/* Glass Morphism for Content Cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(201, 169, 98, 0.2);
+  box-shadow: 0 8px 32px rgba(10, 10, 10, 0.3);
+}
+
+.dark .glass-card {
+  background: rgba(26, 26, 26, 0.7);
+  border: 1px solid rgba(201, 169, 98, 0.3);
+}
+
+/* Elegant Hover Effects */
+.elegant-hover {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.elegant-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(201, 169, 98, 0.4);
+}
+
+/* Decorative Line Breaks */
+.dubai-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--dubai-gold) 50%,
+    transparent 100%
+  );
+  position: relative;
+}
+
+.dubai-divider::before {
+  content: "◆";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--background);
+  padding: 0 1rem;
+  color: var(--dubai-gold);
+  font-size: 0.75rem;
+}
+
+/* Scroll Animation Utilities */
+.fade-in {
+  animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stagger-1 {
+  animation-delay: 0.1s;
+}
+.stagger-2 {
+  animation-delay: 0.2s;
+}
+.stagger-3 {
+  animation-delay: 0.3s;
+}
+.stagger-4 {
+  animation-delay: 0.4s;
 }

@@ -19,9 +19,9 @@ function SocialLink({
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className="group flex text-sm font-medium  transition "
+        className="group flex text-sm font-medium transition"
       >
-        <Icon className="h-6 w-6 flex-none fill-zinc-500 transition group-hover:fill-teal-500" />
+        <Icon className="h-6 w-6 flex-none transition" />
         <span className="ml-4">{children}</span>
       </a>
     </li>
@@ -108,18 +108,24 @@ export function Hero() {
           <a
             href="/CV.pdf"
             download="Anandhu_Satheesh_Resume.pdf"
-            className="group flex text-sm font-medium transition "
+            className="group flex text-sm font-medium transition"
           >
-            <DownloadIcon className="h-6 w-6 flex-none fill-zinc-500 transition group-hover:fill-teal-500" />
+            <DownloadIcon
+              className="h-6 w-6 flex-none transition"
+              style={{ fill: "var(--dubai-gold)" }}
+            />
             <span className="ml-4">Download Resume</span>
           </a>
         </li>
         <li className="mt-4 flex">
           <button
             onClick={handlePassportDownload}
-            className="group flex text-sm font-medium transition "
+            className="group flex text-sm font-medium transition"
           >
-            <DownloadIcon className="h-6 w-6 flex-none fill-zinc-500 transition group-hover:fill-teal-500" />
+            <DownloadIcon
+              className="h-6 w-6 flex-none transition"
+              style={{ fill: "var(--dubai-gold)" }}
+            />
             <span className="ml-4">Download Passport</span>
           </button>
         </li>
@@ -143,7 +149,11 @@ export function Hero() {
               <div className="flex gap-2">
                 <button
                   type="submit"
-                  className="flex-1 bg-teal-500 text-white px-4 py-2 rounded-md hover:bg-teal-600 transition"
+                  className="flex-1 px-4 py-2 rounded-md transition hover:opacity-90"
+                  style={{
+                    backgroundColor: "var(--dubai-gold)",
+                    color: "var(--dubai-obsidian)",
+                  }}
                 >
                   Download
                 </button>

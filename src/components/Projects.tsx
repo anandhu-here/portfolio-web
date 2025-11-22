@@ -217,21 +217,21 @@ export function Projects() {
         </div>
         <h2 className="mt-6 text-xl font-semibold">{project.name}</h2>
 
-        <div className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-sm ">
+        <div className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-sm">
           <span>{project.duration}</span>
           <span>{project.team}</span>
         </div>
 
-        <p className="mt-4 text-sm ">{project.description}</p>
+        <p className="mt-4 text-sm">{project.description}</p>
 
         {/* Key Highlights */}
         <div className="mt-6">
           <h4 className="text-sm font-medium mb-3">Key Features</h4>
           <ul className="space-y-2">
             {project.highlights.map((highlight) => (
-              <li key={highlight} className="flex items-start gap-2 text-sm ">
+              <li key={highlight} className="flex items-start gap-2 text-sm">
                 <svg
-                  className="h-5 w-5 flex-shrink-0 text-teal-500 dark:text-teal-400"
+                  className="h-5 w-5 flex-shrink-0 text-[var(--dubai-gold)]"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -268,7 +268,7 @@ export function Projects() {
             href={project.link.href}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center text-sm font-medium text-teal-500 hover:text-teal-600 dark:text-teal-400 dark:hover:text-teal-300 transition-colors"
+            className="inline-flex items-center text-sm font-medium text-[var(--dubai-gold)] hover:text-[var(--dubai-bronze)] transition-colors"
           >
             <LinkIcon className="h-4 w-4 flex-none mr-2" />
             Visit {project.link.label}
@@ -300,23 +300,23 @@ export function Projects() {
       </div>
       <h2 className="mt-6 text-xl font-semibold">{experience.name}</h2>
 
-      <div className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-sm ">
+      <div className="mt-3 flex flex-wrap gap-x-6 gap-y-1 text-sm">
         <span className="font-medium">{experience.company}</span>
         <span>{experience.location}</span>
         <span>{experience.duration}</span>
         <span>{experience.team}</span>
       </div>
 
-      <p className="mt-4 text-sm ">{experience.description}</p>
+      <p className="mt-4 text-sm">{experience.description}</p>
 
       {/* Key Highlights */}
       <div className="mt-6">
         <h4 className="text-sm font-medium mb-3">Key Achievements</h4>
         <ul className="space-y-2">
           {experience.highlights.map((highlight) => (
-            <li key={highlight} className="flex items-start gap-2 text-sm ">
+            <li key={highlight} className="flex items-start gap-2 text-sm">
               <svg
-                className="h-5 w-5 flex-shrink-0 text-teal-500 dark:text-teal-400"
+                className="h-5 w-5 flex-shrink-0 text-[var(--dubai-gold)]"
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
@@ -357,7 +357,7 @@ export function Projects() {
           <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
             Building solutions that solve real problems.
           </h1>
-          <p className="mt-6 text-base ">
+          <p className="mt-6 text-base">
             From healthcare platforms serving 50+ UK care homes to real-time IoT
             systems processing 10,000+ events per minute—I focus on creating
             scalable, performant applications that deliver measurable business
@@ -377,8 +377,8 @@ export function Projects() {
                 className={clsx(
                   "whitespace-nowrap border-b-2 py-2 px-1 text-sm font-medium transition-colors",
                   activeTab === tab.id
-                    ? "border-teal-500 text-teal-600 dark:border-teal-400 dark:text-teal-400"
-                    : "border-transparent    dark:hover:border-zinc-600 dark:hover:text-zinc-300"
+                    ? "border-[var(--dubai-gold)] text-[var(--dubai-gold)]"
+                    : "border-transparent hover:border-zinc-300 dark:hover:border-zinc-600"
                 )}
               >
                 {tab.label}
@@ -406,7 +406,7 @@ export function Projects() {
         )}
       </div>
 
-      <div className="rounded-2xl border border-dashed border-zinc-300  p-12 text-center ">
+      <div className="rounded-2xl border border-dashed border-zinc-300 p-12 text-center dark:border-zinc-700">
         <h3 className="text-lg font-semibold">More projects in development</h3>
         <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400">
           Always exploring new ideas and solving interesting problems. Check

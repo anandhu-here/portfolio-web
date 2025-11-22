@@ -10,10 +10,7 @@ function NavLink({
   children: React.ReactNode;
 }) {
   return (
-    <Link
-      to={href}
-      className="transition hover:text-teal-500 dark:hover:text-teal-400"
-    >
+    <Link to={href} className="transition hover:text-[var(--dubai-gold)]">
       {children}
     </Link>
   );
@@ -26,14 +23,14 @@ export function Footer() {
         <div className="border-t border-zinc-100 pb-16 pt-10 dark:border-zinc-700/40">
           <ContainerInner>
             <div className="flex flex-col items-center justify-between gap-6 sm:flex-row">
-              <div className="flex flex-wrap justify-center gap-x-6 gap-y-1 text-sm font-medium  ">
+              <div className="flex flex-wrap justify-center gap-x-6 gap-y-1 text-sm font-medium">
                 <NavLink href="/projects">Projects</NavLink>
                 <NavLink href="/skills">Skills</NavLink>
                 <NavLink href="/contact">Contact</NavLink>
                 <a
                   href="/CV.pdf"
                   download="Anandhu_Satheesh_Resume.pdf"
-                  className="transition hover:text-teal-500 dark:hover:text-teal-400"
+                  className="transition hover:text-[var(--dubai-gold)]"
                 >
                   Resume
                 </a>
